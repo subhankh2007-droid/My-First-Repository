@@ -1,2 +1,3 @@
 Name: Syeda Fatima Sughra
 Class: BS AI Green
+I am learning Git and GitHub.
